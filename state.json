@@ -1735,6 +1735,13 @@
    "price": 6800,
    "reason": "privat + 373 km (> 100 km)",
    "title": "Renault Zoe Elektronik"
+  },
+  "3584571415": {
+   "first_seen": "2026-11-28T12:11:18+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault Zoe R110 ZE40 Limited - TÜV Neu"
   }
  },
  "blocked_runs": 0,
