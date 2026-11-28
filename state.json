@@ -1742,6 +1742,34 @@
    "price": 6500,
    "reason": "kara liste: 'unfall'",
    "title": "Renault Zoe R110 ZE40 Limited - TÜV Neu"
+  },
+  "3584645478": {
+   "first_seen": "2026-11-28T13:08:06+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "kara liste: 'unfall'",
+   "title": "+48 889 513 388"
+  },
+  "3584683662": {
+   "first_seen": "2026-11-28T13:07:59+00:00",
+   "notified": false,
+   "price": 4500,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault Zoe ZEN 22 kWh"
+  },
+  "3584687817": {
+   "first_seen": "2026-11-28T13:07:53+00:00",
+   "notified": true,
+   "price": 5500,
+   "reason": "",
+   "title": "Renault ZOE R110 ZE40 *BOSE*Gekauftes Batterie*TÜV*"
+  },
+  "3584715746": {
+   "first_seen": "2026-11-28T13:07:45+00:00",
+   "notified": false,
+   "price": 4500,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE Zen"
   }
  },
  "blocked_runs": 0,
