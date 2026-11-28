@@ -1770,6 +1770,13 @@
    "price": 4500,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE Zen"
+  },
+  "3584759254": {
+   "first_seen": "2026-11-28T14:07:33+00:00",
+   "notified": false,
+   "price": 2500,
+   "reason": "privat + 315 km (> 100 km)",
+   "title": "Nissan Leaf 30 kW"
   }
  },
  "blocked_runs": 0,
