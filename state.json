@@ -1784,6 +1784,20 @@
    "price": 6900,
    "reason": "privat + 475 km (> 100 km)",
    "title": "Umständehalber zu verkaufen"
+  },
+  "3586149637": {
+   "first_seen": "2026-11-29T18:10:17+00:00",
+   "notified": false,
+   "price": 3900,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Peugeot iOn Elektroauto-baugleich mit Mitsubishi i-MiEV,Citroen C"
+  },
+  "3586186102": {
+   "first_seen": "2026-11-29T18:10:11+00:00",
+   "notified": false,
+   "price": 3900,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Peugeot  baugleich mit Mitsubi i-MiEV,Citroen C-Zero"
   }
  },
  "blocked_runs": 0,
