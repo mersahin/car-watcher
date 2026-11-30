@@ -1819,6 +1819,13 @@
    "price": 4000,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Life R110/Z.E. 50 Batteriemiete Life"
+  },
+  "3587148811": {
+   "first_seen": "2026-11-30T20:09:04+00:00",
+   "notified": false,
+   "price": 6000,
+   "reason": "privat + 477 km (> 100 km)",
+   "title": "Renault ZOE Q210 Intens 22 kWh Kaufbatterie 84% SoH"
   }
  },
  "blocked_runs": 0,
