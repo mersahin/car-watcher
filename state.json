@@ -1805,6 +1805,13 @@
    "price": 6300,
    "reason": "privat + 477 km (> 100 km)",
    "title": "Renault Zoe Q210 Intens – Kaufbatterie 22 kWh (84% SoH)"
+  },
+  "3586801705": {
+   "first_seen": "2026-11-30T14:10:09+00:00",
+   "notified": false,
+   "price": 5999,
+   "reason": "kara liste: 'export'",
+   "title": "Renault ZOE Life Wärmepumpe 40AH Batterie 23.3KWH"
   }
  },
  "blocked_runs": 0,
