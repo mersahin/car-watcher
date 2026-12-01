@@ -1875,6 +1875,13 @@
    "price": 3700,
    "reason": "privat + 324 km (> 100 km)",
    "title": "Mitsubishi  i-miev"
+  },
+  "3587782037": {
+   "first_seen": "2026-12-01T16:12:56+00:00",
+   "notified": false,
+   "price": 6250,
+   "reason": "kara liste: 'defekt'",
+   "title": "Renault ZOE R110 Z.E. 40 LIMITED | 109 PS | 41 kWh"
   }
  },
  "blocked_runs": 0,
