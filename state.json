@@ -1833,6 +1833,13 @@
    "price": 3800,
    "reason": "kara liste: 'beschädigt'",
    "title": "Mitsubishi i-MiEV Elektroauto neues Modell, sehr gepflegt"
+  },
+  "3587371658": {
+   "first_seen": "2026-12-01T09:13:52+00:00",
+   "notified": false,
+   "price": 1650,
+   "reason": "kara liste: 'defekt'",
+   "title": "Mitsubishi i-MiEV"
   }
  },
  "blocked_runs": 0,
