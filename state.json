@@ -1861,6 +1861,13 @@
    "price": 3999,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE Intens*Klima*Navi*PDC*Kamera*Inkl.Batterie*"
+  },
+  "3587524328": {
+   "first_seen": "2026-12-01T12:16:59+00:00",
+   "notified": false,
+   "price": 5800,
+   "reason": "kara liste: 'unfall'",
+   "title": "Nissan Leaf Acenta"
   }
  },
  "blocked_runs": 0,
