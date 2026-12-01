@@ -1840,6 +1840,27 @@
    "price": 1650,
    "reason": "kara liste: 'defekt'",
    "title": "Mitsubishi i-MiEV"
+  },
+  "3587402965": {
+   "first_seen": "2026-12-01T10:11:48+00:00",
+   "notified": false,
+   "price": 3950,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE DEFEKT"
+  },
+  "3587432568": {
+   "first_seen": "2026-12-01T10:11:43+00:00",
+   "notified": false,
+   "price": 4750,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Zoe Life*Inkl.Batterie*Navi*Klima*PDC*"
+  },
+  "3587435215": {
+   "first_seen": "2026-12-01T10:11:38+00:00",
+   "notified": false,
+   "price": 3999,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Intens*Klima*Navi*PDC*Kamera*Inkl.Batterie*"
   }
  },
  "blocked_runs": 0,
