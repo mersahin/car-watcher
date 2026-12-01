@@ -1826,6 +1826,13 @@
    "price": 6000,
    "reason": "privat + 477 km (> 100 km)",
    "title": "Renault ZOE Q210 Intens 22 kWh Kaufbatterie 84% SoH"
+  },
+  "3587248149": {
+   "first_seen": "2026-12-01T05:13:05+00:00",
+   "notified": false,
+   "price": 3800,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Mitsubishi i-MiEV Elektroauto neues Modell, sehr gepflegt"
   }
  },
  "blocked_runs": 0,
