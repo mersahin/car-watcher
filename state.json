@@ -1868,8 +1868,15 @@
    "price": 5800,
    "reason": "kara liste: 'unfall'",
    "title": "Nissan Leaf Acenta"
+  },
+  "3587608037": {
+   "first_seen": "2026-12-01T14:11:18+00:00",
+   "notified": false,
+   "price": 3700,
+   "reason": "privat + 324 km (> 100 km)",
+   "title": "Mitsubishi  i-miev"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
