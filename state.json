@@ -1903,6 +1903,13 @@
    "price": 4000,
    "reason": "privat + 312 km (> 100 km)",
    "title": "Renault Zoe Eigentumsbatterie Ladefehler"
+  },
+  "3588861093": {
+   "first_seen": "2026-12-02T20:12:08+00:00",
+   "notified": true,
+   "price": 4790,
+   "reason": "",
+   "title": "Mitsubishi i-MiEV * Klima * Alu * DAB+ *"
   }
  },
  "blocked_runs": 0,
