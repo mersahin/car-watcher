@@ -1896,6 +1896,13 @@
    "price": 6990,
    "reason": "",
    "title": "Renault ZOE Zoe Limited Batterie enthalten/Miete"
+  },
+  "3588604530": {
+   "first_seen": "2026-12-02T16:13:10+00:00",
+   "notified": false,
+   "price": 4000,
+   "reason": "privat + 312 km (> 100 km)",
+   "title": "Renault Zoe Eigentumsbatterie Ladefehler"
   }
  },
  "blocked_runs": 0,
