@@ -1917,6 +1917,13 @@
    "price": 6500,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Zum Verkauf ein Renault Zoe"
+  },
+  "3589027405": {
+   "first_seen": "2026-12-03T08:15:14+00:00",
+   "notified": false,
+   "price": 5500,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Gepflegter Renault ZOE"
   }
  },
  "blocked_runs": 0,
