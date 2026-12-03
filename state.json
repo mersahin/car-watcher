@@ -1938,6 +1938,13 @@
    "price": 3499,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE Zoe Intens *Motorschaden*"
+  },
+  "3589704383": {
+   "first_seen": "2026-12-03T21:09:37+00:00",
+   "notified": false,
+   "price": 6790,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE ELEKTRO AUTOMATIK NAVI SHZ *MIETBATTERIE*"
   }
  },
  "blocked_runs": 0,
