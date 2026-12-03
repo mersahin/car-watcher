@@ -1924,6 +1924,13 @@
    "price": 5500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Gepflegter Renault ZOE"
+  },
+  "3589141731": {
+   "first_seen": "2026-12-03T11:11:13+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe 09/2016"
   }
  },
  "blocked_runs": 0,
