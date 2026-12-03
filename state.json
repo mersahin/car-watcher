@@ -1931,6 +1931,13 @@
    "price": 6500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe 09/2016"
+  },
+  "3589601249": {
+   "first_seen": "2026-12-03T19:09:38+00:00",
+   "notified": false,
+   "price": 3499,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Zoe Intens *Motorschaden*"
   }
  },
  "blocked_runs": 0,
