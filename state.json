@@ -1910,6 +1910,13 @@
    "price": 4790,
    "reason": "",
    "title": "Mitsubishi i-MiEV * Klima * Alu * DAB+ *"
+  },
+  "3588919926": {
+   "first_seen": "2026-12-03T05:11:53+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Zum Verkauf ein Renault Zoe"
   }
  },
  "blocked_runs": 0,
