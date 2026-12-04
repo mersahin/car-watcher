@@ -1945,6 +1945,20 @@
    "price": 6790,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE ELEKTRO AUTOMATIK NAVI SHZ *MIETBATTERIE*"
+  },
+  "3589735844": {
+   "first_seen": "2026-12-04T05:09:18+00:00",
+   "notified": false,
+   "price": 6800,
+   "reason": "privat + 320 km (> 100 km)",
+   "title": "Flitzer mit Isofix und Batterie mit Bateriezertifikat"
+  },
+  "3589771313": {
+   "first_seen": "2026-12-04T05:09:39+00:00",
+   "notified": true,
+   "price": 3490,
+   "reason": "",
+   "title": "Mitsubishi i-MiEV  Verkauf Nur an Händler !"
   }
  },
  "blocked_runs": 0,
