@@ -1973,8 +1973,15 @@
    "price": 1500,
    "reason": "kara liste: 'defekt'",
    "title": "Renault ZOE Intens Intens, 1. Hand  DCDC Wechsler defekt"
+  },
+  "3589972605": {
+   "first_seen": "2026-12-04T11:08:10+00:00",
+   "notified": true,
+   "price": 4999,
+   "reason": "",
+   "title": "Nissan Leaf 100% Elektrisch Automatik Getriebe Top Zustand"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
