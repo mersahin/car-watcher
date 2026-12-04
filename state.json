@@ -1966,8 +1966,15 @@
    "price": 5900,
    "reason": "privat + 354 km (> 100 km)",
    "title": "Renault Zoe R240 inkl. Eigentumsbatterie TÜV Neu 11/28 1. Hand"
+  },
+  "3589896182": {
+   "first_seen": "2026-12-04T10:08:40+00:00",
+   "notified": false,
+   "price": 1500,
+   "reason": "kara liste: 'defekt'",
+   "title": "Renault ZOE Intens Intens, 1. Hand  DCDC Wechsler defekt"
   }
  },
- "blocked_runs": 0,
+ "blocked_runs": 1,
  "empty_runs": 0
 }
