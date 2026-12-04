@@ -1994,6 +1994,13 @@
    "price": 5000,
    "reason": "privat + 358 km (> 100 km)",
    "title": "Renault Zoe EZ ab 2016, mit Reichweite um die 200km oder mehr"
+  },
+  "3590430871": {
+   "first_seen": "2026-12-04T20:08:52+00:00",
+   "notified": false,
+   "price": 7000,
+   "reason": "privat + 114 km (> 100 km)",
+   "title": "8"
   }
  },
  "blocked_runs": 0,
