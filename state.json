@@ -1959,6 +1959,13 @@
    "price": 3490,
    "reason": "",
    "title": "Mitsubishi i-MiEV  Verkauf Nur an Händler !"
+  },
+  "3589846739": {
+   "first_seen": "2026-12-04T09:10:09+00:00",
+   "notified": false,
+   "price": 5900,
+   "reason": "privat + 354 km (> 100 km)",
+   "title": "Renault Zoe R240 inkl. Eigentumsbatterie TÜV Neu 11/28 1. Hand"
   }
  },
  "blocked_runs": 0,
