@@ -1980,6 +1980,13 @@
    "price": 4999,
    "reason": "",
    "title": "Nissan Leaf 100% Elektrisch Automatik Getriebe Top Zustand"
+  },
+  "3590032305": {
+   "first_seen": "2026-12-04T12:12:25+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "privat + 358 km (> 100 km)",
+   "title": "Renault Zoe EZ ab 2016, mit Reichweite um die 200km oder mehr"
   }
  },
  "blocked_runs": 0,
