@@ -2022,6 +2022,13 @@
    "price": 6400,
    "reason": "privat + 321 km (> 100 km)",
    "title": "Renault zoe"
+  },
+  "3590799926": {
+   "first_seen": "2026-12-05T11:07:16+00:00",
+   "notified": false,
+   "price": 6900,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE Z.E. 40 (41 kWh) - Top Zustand!"
   }
  },
  "blocked_runs": 0,
