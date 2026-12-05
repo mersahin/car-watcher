@@ -2008,6 +2008,20 @@
    "price": 6650,
    "reason": "privat + 454 km (> 100 km)",
    "title": "Renault Zoe Q 210"
+  },
+  "3590741369": {
+   "first_seen": "2026-12-05T10:07:59+00:00",
+   "notified": false,
+   "price": 3690,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Zoe Zen"
+  },
+  "3590752779": {
+   "first_seen": "2026-12-05T10:08:08+00:00",
+   "notified": false,
+   "price": 6400,
+   "reason": "privat + 321 km (> 100 km)",
+   "title": "Renault zoe"
   }
  },
  "blocked_runs": 0,
