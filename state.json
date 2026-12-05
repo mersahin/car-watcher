@@ -2050,6 +2050,13 @@
    "price": 6800,
    "reason": "privat + 278 km (> 100 km)",
    "title": "Renault ZOE Intens zzgl. Batterie"
+  },
+  "3591344863": {
+   "first_seen": "2026-12-05T19:06:51+00:00",
+   "notified": false,
+   "price": 6990,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE Intens R135 mit Batterie CCS Ladung"
   }
  },
  "blocked_runs": 0,
