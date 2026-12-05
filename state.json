@@ -2036,6 +2036,20 @@
    "price": 4000,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE Elektro | Weiß | Top Cityflitzer | EZ 2022"
+  },
+  "3591250938": {
+   "first_seen": "2026-12-05T17:07:03+00:00",
+   "notified": false,
+   "price": 3800,
+   "reason": "privat + 402 km (> 100 km)",
+   "title": "Nissan Leaf Acenta 30kWh Acenta"
+  },
+  "3591280473": {
+   "first_seen": "2026-12-05T17:07:13+00:00",
+   "notified": false,
+   "price": 6800,
+   "reason": "privat + 278 km (> 100 km)",
+   "title": "Renault ZOE Intens zzgl. Batterie"
   }
  },
  "blocked_runs": 0,
