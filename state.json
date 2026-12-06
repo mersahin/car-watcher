@@ -2078,6 +2078,13 @@
    "price": 5700,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe – 22kWh inkl.Batterie"
+  },
+  "3592381741": {
+   "first_seen": "2026-12-06T18:09:22+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "privat + 155 km (> 100 km)",
+   "title": "Renault Zoe Elektro -2014"
   }
  },
  "blocked_runs": 0,
