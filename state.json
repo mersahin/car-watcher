@@ -2057,6 +2057,13 @@
    "price": 6990,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Intens R135 mit Batterie CCS Ladung"
+  },
+  "3591524954": {
+   "first_seen": "2026-12-06T05:08:19+00:00",
+   "notified": false,
+   "price": 1500,
+   "reason": "kara liste: 'bastler'",
+   "title": "Mitsubishi i-MiEV / Peugeot iOn / Citroën C-Zero / Elektro Auto"
   }
  },
  "blocked_runs": 0,
