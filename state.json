@@ -2064,6 +2064,13 @@
    "price": 1500,
    "reason": "kara liste: 'bastler'",
    "title": "Mitsubishi i-MiEV / Peugeot iOn / Citroën C-Zero / Elektro Auto"
+  },
+  "3591817025": {
+   "first_seen": "2026-12-06T12:10:52+00:00",
+   "notified": false,
+   "price": 5700,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe – 22kWh inkl.Batterie"
   }
  },
  "blocked_runs": 0,
