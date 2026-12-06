@@ -2085,6 +2085,13 @@
    "price": 5000,
    "reason": "privat + 155 km (> 100 km)",
    "title": "Renault Zoe Elektro -2014"
+  },
+  "3592516945": {
+   "first_seen": "2026-12-06T20:07:59+00:00",
+   "notified": false,
+   "price": 6900,
+   "reason": "privat + 339 km (> 100 km)",
+   "title": "Renault ZOE Intens"
   }
  },
  "blocked_runs": 0,
