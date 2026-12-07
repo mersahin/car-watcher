@@ -2120,6 +2120,13 @@
    "price": 6890,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Z.E. 40*AIRBAGS Ok*Inklusive Batterie*"
+  },
+  "3593311211": {
+   "first_seen": "2026-12-07T19:07:57+00:00",
+   "notified": false,
+   "price": 2950,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe"
   }
  },
  "blocked_runs": 0,
