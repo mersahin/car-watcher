@@ -2127,6 +2127,13 @@
    "price": 2950,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe"
+  },
+  "3593396187": {
+   "first_seen": "2026-12-07T21:07:43+00:00",
+   "notified": false,
+   "price": 3500,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE Intens R135/Z.E. 50 Batteriemiete - DEFEKT"
   }
  },
  "blocked_runs": 0,
