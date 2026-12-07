@@ -2092,6 +2092,13 @@
    "price": 6900,
    "reason": "privat + 339 km (> 100 km)",
    "title": "Renault ZOE Intens"
+  },
+  "3592677850": {
+   "first_seen": "2026-12-07T07:12:10+00:00",
+   "notified": false,
+   "price": 4000,
+   "reason": "privat + 336 km (> 100 km)",
+   "title": "Renault ZOE Kaufbatterie Läd nicht"
   }
  },
  "blocked_runs": 0,
