@@ -2113,6 +2113,13 @@
    "price": 3500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault zoe Q210 22KW Lädt nicht über drei Phasen.Festpreis"
+  },
+  "3593147393": {
+   "first_seen": "2026-12-07T16:09:35+00:00",
+   "notified": false,
+   "price": 6890,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE Z.E. 40*AIRBAGS Ok*Inklusive Batterie*"
   }
  },
  "blocked_runs": 0,
