@@ -2134,6 +2134,27 @@
    "price": 3500,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Intens R135/Z.E. 50 Batteriemiete - DEFEKT"
+  },
+  "3593599359": {
+   "first_seen": "2026-12-08T10:09:05+00:00",
+   "notified": false,
+   "price": 1000,
+   "reason": "kara liste: 'unfall'",
+   "title": "?"
+  },
+  "3593601603": {
+   "first_seen": "2026-12-08T10:09:01+00:00",
+   "notified": false,
+   "price": 2499,
+   "reason": "kara liste: 'unfall'",
+   "title": "Ich suche ein Renault Zoe Unfall Oder Defekt"
+  },
+  "3593605661": {
+   "first_seen": "2026-12-08T10:08:55+00:00",
+   "notified": false,
+   "price": 4399,
+   "reason": "kara liste: 'defekt'",
+   "title": "Renault Zoe 40Kwh"
   }
  },
  "blocked_runs": 0,
