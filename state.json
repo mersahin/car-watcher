@@ -2155,6 +2155,13 @@
    "price": 4399,
    "reason": "kara liste: 'defekt'",
    "title": "Renault Zoe 40Kwh"
+  },
+  "3593739157": {
+   "first_seen": "2026-12-08T12:12:22+00:00",
+   "notified": true,
+   "price": 5000,
+   "reason": "",
+   "title": "Renault ZOE Zoe Life"
   }
  },
  "blocked_runs": 0,
