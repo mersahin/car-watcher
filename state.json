@@ -2169,6 +2169,13 @@
    "price": 3800,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Elektro"
+  },
+  "3594467326": {
+   "first_seen": "2026-12-09T10:10:19+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault Zoe 41 kw"
   }
  },
  "blocked_runs": 0,
