@@ -2190,6 +2190,20 @@
    "price": 5490,
    "reason": "kara liste: 'export'",
    "title": "Renault Zoe Life"
+  },
+  "3594584149": {
+   "first_seen": "2026-12-09T12:14:48+00:00",
+   "notified": false,
+   "price": 4999,
+   "reason": "kara liste: 'unfall'",
+   "title": "Suche einen Renault Zoe mit Defekt oder nach einem Unfall"
+  },
+  "3594596824": {
+   "first_seen": "2026-12-09T12:14:59+00:00",
+   "notified": false,
+   "price": 3000,
+   "reason": "privat + 479 km (> 100 km)",
+   "title": "Peugeot iOn Elektroauto inkl. 2 Ladekabeln"
   }
  },
  "blocked_runs": 0,
