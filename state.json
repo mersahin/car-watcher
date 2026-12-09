@@ -2163,6 +2163,13 @@
    "reason": "",
    "title": "Renault ZOE Zoe Life"
   },
+  "3593826142": {
+   "first_seen": "2026-12-09T11:09:20+00:00",
+   "notified": false,
+   "price": 2950,
+   "reason": "privat + 346 km (> 100 km)",
+   "title": "Nissan Leaf"
+  },
   "3594131134": {
    "first_seen": "2026-12-08T19:07:22+00:00",
    "notified": false,
@@ -2176,6 +2183,13 @@
    "price": 6500,
    "reason": "kara liste: 'unfall'",
    "title": "Renault Zoe 41 kw"
+  },
+  "3594500103": {
+   "first_seen": "2026-12-09T11:09:32+00:00",
+   "notified": false,
+   "price": 5490,
+   "reason": "kara liste: 'export'",
+   "title": "Renault Zoe Life"
   }
  },
  "blocked_runs": 0,
