@@ -2170,6 +2170,13 @@
    "reason": "privat + 346 km (> 100 km)",
    "title": "Nissan Leaf"
   },
+  "3594014548": {
+   "first_seen": "2026-12-09T13:10:49+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "renault zoe  109ps ertz 2020 109ps"
+  },
   "3594131134": {
    "first_seen": "2026-12-08T19:07:22+00:00",
    "notified": false,
