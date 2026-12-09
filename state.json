@@ -850,7 +850,7 @@
   "3563354451": {
    "first_seen": "2026-11-06T15:09:26+00:00",
    "notified": true,
-   "price": 3990,
+   "price": 3500,
    "reason": "",
    "title": "Nissan Leaf Tekna"
   },
@@ -2211,6 +2211,20 @@
    "price": 3000,
    "reason": "privat + 479 km (> 100 km)",
    "title": "Peugeot iOn Elektroauto inkl. 2 Ladekabeln"
+  },
+  "3594685392": {
+   "first_seen": "2026-12-09T15:09:50+00:00",
+   "notified": false,
+   "price": 6870,
+   "reason": "kiralık batarya: 'batteriemiete'",
+   "title": "Renault ZOE Z.E. 40 BATTERIEMIETE MIT OPT."
+  },
+  "3594728823": {
+   "first_seen": "2026-12-09T15:09:45+00:00",
+   "notified": false,
+   "price": 5990,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault Zoe Intens*TüvNeu*Navi*Kamera*Tempomat*Mietakku*"
   }
  },
  "blocked_runs": 0,
