@@ -2225,6 +2225,13 @@
    "price": 5990,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault Zoe Intens*TüvNeu*Navi*Kamera*Tempomat*Mietakku*"
+  },
+  "3595280225": {
+   "first_seen": "2026-12-10T10:10:43+00:00",
+   "notified": false,
+   "price": 6900,
+   "reason": "privat + 222 km (> 100 km)",
+   "title": "Renault ZOE Z.E. 40 R90"
   }
  },
  "blocked_runs": 0,
