@@ -2246,6 +2246,13 @@
    "price": 4500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe INTENS R135 – 52 kWh Kaufbatterie – Motorschaden"
+  },
+  "3595374805": {
+   "first_seen": "2026-12-10T12:15:04+00:00",
+   "notified": false,
+   "price": 5600,
+   "reason": "privat + 174 km (> 100 km)",
+   "title": "Renault ZOE Intens Intens"
   }
  },
  "blocked_runs": 0,
