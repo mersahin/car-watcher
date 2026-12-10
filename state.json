@@ -2260,6 +2260,20 @@
    "price": 4890,
    "reason": "",
    "title": "Mitsubishi i-MiEV Basis KLIMA ISOFIX CD-RADIO"
+  },
+  "3595606479": {
+   "first_seen": "2026-12-10T16:10:09+00:00",
+   "notified": false,
+   "price": 2999,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe Laderegler defekt mit Mietbatterie"
+  },
+  "3595627204": {
+   "first_seen": "2026-12-10T16:10:03+00:00",
+   "notified": false,
+   "price": 3000,
+   "reason": "kara liste: 'defekt'",
+   "title": "Renault ZOE DC/DC Wandler defekt"
   }
  },
  "blocked_runs": 0,
