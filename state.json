@@ -2253,6 +2253,13 @@
    "price": 5600,
    "reason": "privat + 174 km (> 100 km)",
    "title": "Renault ZOE Intens Intens"
+  },
+  "3595490259": {
+   "first_seen": "2026-12-10T15:10:15+00:00",
+   "notified": true,
+   "price": 4890,
+   "reason": "",
+   "title": "Mitsubishi i-MiEV Basis KLIMA ISOFIX CD-RADIO"
   }
  },
  "blocked_runs": 0,
