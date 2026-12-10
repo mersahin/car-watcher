@@ -2281,6 +2281,13 @@
    "price": 6500,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault Zoe  109 PS"
+  },
+  "3595839005": {
+   "first_seen": "2026-12-10T21:08:59+00:00",
+   "notified": false,
+   "price": 5990,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE Experience CCS R110/Z.E. 50 Batteriekauf"
   }
  },
  "blocked_runs": 0,
