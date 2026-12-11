@@ -2323,8 +2323,15 @@
    "price": 2850,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE"
+  },
+  "3596595045": {
+   "first_seen": "2026-12-11T21:08:48+00:00",
+   "notified": false,
+   "price": 5200,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE R110 ZE40 Limited Neuen TÜV"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
