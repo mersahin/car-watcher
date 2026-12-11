@@ -2302,6 +2302,20 @@
    "price": 5900,
    "reason": "",
    "title": "Renault ZOE Zoe Life inkusive Batterie"
+  },
+  "3596323966": {
+   "first_seen": "2026-12-11T15:09:49+00:00",
+   "notified": true,
+   "price": 3999,
+   "reason": "",
+   "title": "Renault ZOE Zoe Zen INKLUSIVE BATTERIE"
+  },
+  "3596338037": {
+   "first_seen": "2026-12-11T15:09:53+00:00",
+   "notified": false,
+   "price": 5500,
+   "reason": "privat + 492 km (> 100 km)",
+   "title": "Renault ZOE Life Life"
   }
  },
  "blocked_runs": 0,
