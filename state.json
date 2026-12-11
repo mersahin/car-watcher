@@ -2316,6 +2316,13 @@
    "price": 5500,
    "reason": "privat + 492 km (> 100 km)",
    "title": "Renault ZOE Life Life"
+  },
+  "3596442579": {
+   "first_seen": "2026-12-11T16:11:34+00:00",
+   "notified": false,
+   "price": 2850,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE"
   }
  },
  "blocked_runs": 0,
