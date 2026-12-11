@@ -2288,6 +2288,13 @@
    "price": 5990,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Experience CCS R110/Z.E. 50 Batteriekauf"
+  },
+  "3595937893": {
+   "first_seen": "2026-12-11T06:17:18+00:00",
+   "notified": true,
+   "price": 4500,
+   "reason": "",
+   "title": "Renault Zoe 22 kWh (Batterie Eigentum)"
   }
  },
  "blocked_runs": 0,
