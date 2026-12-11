@@ -2295,6 +2295,13 @@
    "price": 4500,
    "reason": "",
    "title": "Renault Zoe 22 kWh (Batterie Eigentum)"
+  },
+  "3595986503": {
+   "first_seen": "2026-12-11T08:13:18+00:00",
+   "notified": true,
+   "price": 5900,
+   "reason": "",
+   "title": "Renault ZOE Zoe Life inkusive Batterie"
   }
  },
  "blocked_runs": 0,
