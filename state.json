@@ -2330,6 +2330,13 @@
    "price": 5200,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE R110 ZE40 Limited Neuen TÜV"
+  },
+  "3596893691": {
+   "first_seen": "2026-12-12T10:08:37+00:00",
+   "notified": false,
+   "price": 6390,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE TÜV & Eig. Batterie, Sehr gute Ausstattung"
   }
  },
  "blocked_runs": 0,
