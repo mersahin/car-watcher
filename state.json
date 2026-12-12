@@ -2344,6 +2344,27 @@
    "price": 6750,
    "reason": "privat + 474 km (> 100 km)",
    "title": "Renault Zoe Elektro Klima Automatik fahrbereit"
+  },
+  "3597022460": {
+   "first_seen": "2026-12-12T12:13:30+00:00",
+   "notified": false,
+   "price": 3950,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Intens R135/Z.E. 50 Batteriemiete Intens"
+  },
+  "3597061284": {
+   "first_seen": "2026-12-12T12:13:16+00:00",
+   "notified": true,
+   "price": 1990,
+   "reason": "",
+   "title": "Nissan Leaf Tekna 24 kWh Battery*KAUFBATTERIE*"
+  },
+  "3597082347": {
+   "first_seen": "2026-12-12T12:13:24+00:00",
+   "notified": false,
+   "price": 6790,
+   "reason": "kiralık batarya: 'batteriemiete'",
+   "title": "Renault Zoe Z.E. 40 Elektro"
   }
  },
  "blocked_runs": 0,
