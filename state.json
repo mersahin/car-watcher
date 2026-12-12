@@ -2372,8 +2372,15 @@
    "price": 3490,
    "reason": "",
    "title": "Renault ZOE Z.E. 40 R90"
+  },
+  "3597341314": {
+   "first_seen": "2026-12-12T16:09:49+00:00",
+   "notified": false,
+   "price": 6490,
+   "reason": "privat + 383 km (> 100 km)",
+   "title": "Nissan Leaf E - Tekna - Volleder u Bose"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
