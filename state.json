@@ -2337,6 +2337,13 @@
    "price": 6390,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE TÜV & Eig. Batterie, Sehr gute Ausstattung"
+  },
+  "3596959000": {
+   "first_seen": "2026-12-12T11:08:32+00:00",
+   "notified": false,
+   "price": 6750,
+   "reason": "privat + 474 km (> 100 km)",
+   "title": "Renault Zoe Elektro Klima Automatik fahrbereit"
   }
  },
  "blocked_runs": 0,
