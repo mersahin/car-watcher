@@ -2365,6 +2365,13 @@
    "price": 6790,
    "reason": "kiralık batarya: 'batteriemiete'",
    "title": "Renault Zoe Z.E. 40 Elektro"
+  },
+  "3597131915": {
+   "first_seen": "2026-12-12T13:08:52+00:00",
+   "notified": true,
+   "price": 3490,
+   "reason": "",
+   "title": "Renault ZOE Z.E. 40 R90"
   }
  },
  "blocked_runs": 0,
