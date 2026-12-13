@@ -2400,6 +2400,13 @@
    "price": 5350,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE Intens"
+  },
+  "3598504441": {
+   "first_seen": "2026-12-13T17:08:36+00:00",
+   "notified": true,
+   "price": 4700,
+   "reason": "",
+   "title": "Nissan Leaf"
   }
  },
  "blocked_runs": 0,
