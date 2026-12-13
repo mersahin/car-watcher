@@ -2393,6 +2393,13 @@
    "price": 6930,
    "reason": "kara liste: 'defekt'",
    "title": "Renault Zoe"
+  },
+  "3597842276": {
+   "first_seen": "2026-12-13T10:09:21+00:00",
+   "notified": false,
+   "price": 5350,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE Intens"
   }
  },
  "blocked_runs": 0,
