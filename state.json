@@ -2386,6 +2386,13 @@
    "price": 4200,
    "reason": "privat + 330 km (> 100 km)",
    "title": "E-Auto mit Eigentum Batterie"
+  },
+  "3597695632": {
+   "first_seen": "2026-12-13T06:15:38+00:00",
+   "notified": false,
+   "price": 6930,
+   "reason": "kara liste: 'defekt'",
+   "title": "Renault Zoe"
   }
  },
  "blocked_runs": 0,
