@@ -2414,8 +2414,15 @@
    "price": 4999,
    "reason": "",
    "title": "Renault ZOE Zoe Intens (TÜV 03/2028)"
+  },
+  "3599405298": {
+   "first_seen": "2026-12-14T17:09:13+00:00",
+   "notified": false,
+   "price": 4250,
+   "reason": "kara liste: 'bastler'",
+   "title": "Renault ZOE Zen / 2.Hand / inklusive Batterie / COC"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
