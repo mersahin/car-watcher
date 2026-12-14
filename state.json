@@ -2428,6 +2428,13 @@
    "price": 1200,
    "reason": "kara liste: 'unfall'",
    "title": "Citroen C-Zero Tendance 50KW Unfallwagen"
+  },
+  "3599511102": {
+   "first_seen": "2026-12-14T19:08:41+00:00",
+   "notified": false,
+   "price": 2500,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe"
   }
  },
  "blocked_runs": 0,
