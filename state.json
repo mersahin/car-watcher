@@ -2407,8 +2407,15 @@
    "price": 4700,
    "reason": "",
    "title": "Nissan Leaf"
+  },
+  "3599210630": {
+   "first_seen": "2026-12-14T14:11:15+00:00",
+   "notified": true,
+   "price": 4999,
+   "reason": "",
+   "title": "Renault ZOE Zoe Intens (TÜV 03/2028)"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
