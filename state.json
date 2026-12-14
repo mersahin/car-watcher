@@ -2421,6 +2421,13 @@
    "price": 4250,
    "reason": "kara liste: 'bastler'",
    "title": "Renault ZOE Zen / 2.Hand / inklusive Batterie / COC"
+  },
+  "3599461954": {
+   "first_seen": "2026-12-14T18:11:21+00:00",
+   "notified": false,
+   "price": 1200,
+   "reason": "kara liste: 'unfall'",
+   "title": "Citroen C-Zero Tendance 50KW Unfallwagen"
   }
  },
  "blocked_runs": 0,
