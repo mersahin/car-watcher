@@ -2491,6 +2491,13 @@
    "price": 6200,
    "reason": "privat + 474 km (> 100 km)",
    "title": "Renault Zoe eigene Batterie keine Miete"
+  },
+  "3600322319": {
+   "first_seen": "2026-12-15T19:08:34+00:00",
+   "notified": true,
+   "price": 5100,
+   "reason": "",
+   "title": "Nissan Leaf"
   }
  },
  "blocked_runs": 0,
