@@ -2477,6 +2477,20 @@
    "price": 4990,
    "reason": "kara liste: 'beschädigt'",
    "title": "Nissan Leaf Acenta/SitzHzg/Navi/"
+  },
+  "3600163425": {
+   "first_seen": "2026-12-15T16:11:27+00:00",
+   "notified": false,
+   "price": 3490,
+   "reason": "privat + 243 km (> 100 km)",
+   "title": "Renault ZOE Elektro ZE40 OHNE BATTERIE"
+  },
+  "3600176852": {
+   "first_seen": "2026-12-15T16:11:22+00:00",
+   "notified": false,
+   "price": 6200,
+   "reason": "privat + 474 km (> 100 km)",
+   "title": "Renault Zoe eigene Batterie keine Miete"
   }
  },
  "blocked_runs": 0,
