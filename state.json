@@ -2257,9 +2257,16 @@
   "3595490259": {
    "first_seen": "2026-12-10T15:10:15+00:00",
    "notified": true,
-   "price": 4890,
+   "price": 3890,
    "reason": "",
    "title": "Mitsubishi i-MiEV Basis KLIMA ISOFIX CD-RADIO"
+  },
+  "3595498117": {
+   "first_seen": "2026-12-15T06:17:52+00:00",
+   "notified": true,
+   "price": 4890,
+   "reason": "",
+   "title": "Peugeot iOn Modell 2017 KLIMA CD-RADIO SHZG USB"
   },
   "3595606479": {
    "first_seen": "2026-12-10T16:10:09+00:00",
@@ -2437,6 +2444,6 @@
    "title": "Renault Zoe"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
