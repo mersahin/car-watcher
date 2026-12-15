@@ -2442,6 +2442,13 @@
    "price": 2500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe"
+  },
+  "3599796185": {
+   "first_seen": "2026-12-15T09:11:33+00:00",
+   "notified": false,
+   "price": 3750,
+   "reason": "kara liste: 'unfall'",
+   "title": "Nissan Leaf Electric 80kw"
   }
  },
  "blocked_runs": 0,
