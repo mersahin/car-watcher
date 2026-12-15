@@ -2498,6 +2498,13 @@
    "price": 5100,
    "reason": "",
    "title": "Nissan Leaf"
+  },
+  "3600428918": {
+   "first_seen": "2026-12-15T21:09:08+00:00",
+   "notified": true,
+   "price": 5500,
+   "reason": "",
+   "title": "Renault ZOE Zoe Intens,Euro-6,Kamera,Inklusive Batterie"
   }
  },
  "blocked_runs": 0,
