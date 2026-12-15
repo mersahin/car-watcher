@@ -2463,6 +2463,20 @@
    "price": 6499,
    "reason": "privat + 325 km (> 100 km)",
    "title": "Renault ZOE - 22kWh - Kamera"
+  },
+  "3600099442": {
+   "first_seen": "2026-12-15T15:10:21+00:00",
+   "notified": true,
+   "price": 6880,
+   "reason": "",
+   "title": "Renault ZOE Zoe Intens - Navi - Kamera"
+  },
+  "3600107458": {
+   "first_seen": "2026-12-15T15:10:09+00:00",
+   "notified": false,
+   "price": 4990,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Nissan Leaf Acenta/SitzHzg/Navi/"
   }
  },
  "blocked_runs": 0,
