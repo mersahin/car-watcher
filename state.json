@@ -2519,6 +2519,13 @@
    "price": 3500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe Elektrisch, mit Mietbatterie oder gekaufter Batterie"
+  },
+  "3600687314": {
+   "first_seen": "2026-12-16T11:07:55+00:00",
+   "notified": true,
+   "price": 5850,
+   "reason": "",
+   "title": "Renault Zoe Life 52kWh TEMP+VIRTUAL"
   }
  },
  "blocked_runs": 0,
