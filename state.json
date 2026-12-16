@@ -2533,6 +2533,13 @@
    "price": 3100,
    "reason": "privat + 355 km (> 100 km)",
    "title": "14"
+  },
+  "3601041141": {
+   "first_seen": "2026-12-16T17:06:44+00:00",
+   "notified": true,
+   "price": 6490,
+   "reason": "",
+   "title": "Renault ZOE Zoe Intens"
   }
  },
  "blocked_runs": 0,
