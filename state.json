@@ -2540,6 +2540,20 @@
    "price": 6490,
    "reason": "",
    "title": "Renault ZOE Zoe Intens"
+  },
+  "3601361470": {
+   "first_seen": "2026-12-17T09:08:24+00:00",
+   "notified": false,
+   "price": 4900,
+   "reason": "kara liste: 'export'",
+   "title": "Renault ZOE Zoe Life inkl.Batterie"
+  },
+  "3601388333": {
+   "first_seen": "2026-12-17T09:08:31+00:00",
+   "notified": true,
+   "price": 5700,
+   "reason": "",
+   "title": "Renault Zoe 22kWh.  Mit Batterie"
   }
  },
  "blocked_runs": 0,
