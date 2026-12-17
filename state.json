@@ -2561,6 +2561,13 @@
    "price": 5700,
    "reason": "",
    "title": "Renault Zoe 22kWh.  Mit Batterie"
+  },
+  "3601777058": {
+   "first_seen": "2026-12-17T17:06:51+00:00",
+   "notified": true,
+   "price": 5999,
+   "reason": "",
+   "title": "Renault ZOE Zoe Cargo"
   }
  },
  "blocked_runs": 0,
