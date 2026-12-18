@@ -2317,6 +2317,13 @@
    "reason": "kara liste: 'beschädigt'",
    "title": "Nissan Leaf e+ N-Connecta 62 kWh 160 kW FOLIERT GRAU !"
   },
+  "3596199645": {
+   "first_seen": "2026-12-18T10:08:00+00:00",
+   "notified": false,
+   "price": 4950,
+   "reason": "kara liste: 'export'",
+   "title": "Mitsubishi i-MiEV Elektro Automatik/Klima/Bluetooth"
+  },
   "3596323966": {
    "first_seen": "2026-12-11T15:09:49+00:00",
    "notified": true,
@@ -2570,6 +2577,6 @@
    "title": "Renault ZOE Zoe Cargo"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
