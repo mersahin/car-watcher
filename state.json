@@ -2582,6 +2582,20 @@
    "price": 4490,
    "reason": "",
    "title": "Renault ZOE Zoe Zen / Eigentumsbatterie"
+  },
+  "3602380248": {
+   "first_seen": "2026-12-18T14:08:09+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Defekt - ZOE  R135/Z.E. 50 inklusive Batterie"
+  },
+  "3602397342": {
+   "first_seen": "2026-12-18T14:08:04+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Defekt Renault Zoe R135 50 inklusive Batterie"
   }
  },
  "blocked_runs": 0,
