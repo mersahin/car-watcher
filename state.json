@@ -2575,6 +2575,13 @@
    "price": 5999,
    "reason": "",
    "title": "Renault ZOE Zoe Cargo"
+  },
+  "3602320535": {
+   "first_seen": "2026-12-18T13:07:32+00:00",
+   "notified": true,
+   "price": 4490,
+   "reason": "",
+   "title": "Renault ZOE Zoe Zen / Eigentumsbatterie"
   }
  },
  "blocked_runs": 0,
