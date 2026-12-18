@@ -2603,6 +2603,13 @@
    "price": 1500,
    "reason": "kara liste: 'unfall'",
    "title": "Bastler sucht Renault Zoe defekt, ohne TÜV, Unfall"
+  },
+  "3602534801": {
+   "first_seen": "2026-12-18T17:06:56+00:00",
+   "notified": false,
+   "price": 5800,
+   "reason": "privat + 309 km (> 100 km)",
+   "title": "Renault ZOE Intens mit Batterie Intens"
   }
  },
  "blocked_runs": 0,
