@@ -2610,6 +2610,13 @@
    "price": 5800,
    "reason": "privat + 309 km (> 100 km)",
    "title": "Renault ZOE Intens mit Batterie Intens"
+  },
+  "3602621470": {
+   "first_seen": "2026-12-18T19:07:20+00:00",
+   "notified": false,
+   "price": 5555,
+   "reason": "kiralık batarya: 'leasing-batterie'",
+   "title": "Nissan Leaf Acenta"
   }
  },
  "blocked_runs": 0,
