@@ -2596,6 +2596,13 @@
    "price": 5000,
    "reason": "kara liste: 'beschädigt'",
    "title": "Defekt Renault Zoe R135 50 inklusive Batterie"
+  },
+  "3602506778": {
+   "first_seen": "2026-12-18T16:08:35+00:00",
+   "notified": false,
+   "price": 1500,
+   "reason": "kara liste: 'unfall'",
+   "title": "Bastler sucht Renault Zoe defekt, ohne TÜV, Unfall"
   }
  },
  "blocked_runs": 0,
