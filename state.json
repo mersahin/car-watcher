@@ -2624,8 +2624,15 @@
    "price": 2599,
    "reason": "privat + 333 km (> 100 km)",
    "title": "Elektroauto Peugeot iOn TÜV 2028 e-Auto C-Zero i-MiEV"
+  },
+  "3603467270": {
+   "first_seen": "2026-12-19T19:06:15+00:00",
+   "notified": false,
+   "price": 6300,
+   "reason": "privat + 268 km (> 100 km)",
+   "title": "Renault Zoe Elektro Flitzer TÜV Neu"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
