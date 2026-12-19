@@ -2631,6 +2631,13 @@
    "price": 6300,
    "reason": "privat + 268 km (> 100 km)",
    "title": "Renault Zoe Elektro Flitzer TÜV Neu"
+  },
+  "3603598944": {
+   "first_seen": "2026-12-19T21:06:14+00:00",
+   "notified": false,
+   "price": 4800,
+   "reason": "privat + 338 km (> 100 km)",
+   "title": "Renault Zoe"
   }
  },
  "blocked_runs": 0,
