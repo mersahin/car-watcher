@@ -2617,6 +2617,13 @@
    "price": 5555,
    "reason": "kiralık batarya: 'leasing-batterie'",
    "title": "Nissan Leaf Acenta"
+  },
+  "3602959220": {
+   "first_seen": "2026-12-19T10:06:39+00:00",
+   "notified": false,
+   "price": 2599,
+   "reason": "privat + 333 km (> 100 km)",
+   "title": "Elektroauto Peugeot iOn TÜV 2028 e-Auto C-Zero i-MiEV"
   }
  },
  "blocked_runs": 0,
