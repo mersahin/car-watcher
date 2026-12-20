@@ -2666,6 +2666,20 @@
    "price": 3300,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe Elektroauto"
+  },
+  "3604504232": {
+   "first_seen": "2026-12-20T19:06:30+00:00",
+   "notified": true,
+   "price": 4000,
+   "reason": "",
+   "title": "Renalut ZOE"
+  },
+  "3604542219": {
+   "first_seen": "2026-12-20T19:06:25+00:00",
+   "notified": false,
+   "price": 5000,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE Intens Intens"
   }
  },
  "blocked_runs": 0,
