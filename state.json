@@ -2659,6 +2659,13 @@
    "price": 3999,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE 22 kWh Kaufbatterie 8 Fach Navi PDC 3. Hd Klimadefekt"
+  },
+  "3603976232": {
+   "first_seen": "2026-12-20T12:09:32+00:00",
+   "notified": false,
+   "price": 3300,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe Elektroauto"
   }
  },
  "blocked_runs": 0,
