@@ -2645,6 +2645,20 @@
    "price": 4800,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault zoe baujahr 2015"
+  },
+  "3603910192": {
+   "first_seen": "2026-12-20T11:06:08+00:00",
+   "notified": false,
+   "price": 3000,
+   "reason": "kara liste: 'unfall'",
+   "title": "Kaufe Renault Zoe ab 2016 (40/41 kWh) mit Kaufbatterie"
+  },
+  "3603924494": {
+   "first_seen": "2026-12-20T11:06:03+00:00",
+   "notified": false,
+   "price": 3999,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE 22 kWh Kaufbatterie 8 Fach Navi PDC 3. Hd Klimadefekt"
   }
  },
  "blocked_runs": 0,
