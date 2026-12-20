@@ -2638,6 +2638,13 @@
    "price": 4800,
    "reason": "privat + 338 km (> 100 km)",
    "title": "Renault Zoe"
+  },
+  "3603791585": {
+   "first_seen": "2026-12-20T10:06:34+00:00",
+   "notified": false,
+   "price": 4800,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault zoe baujahr 2015"
   }
  },
  "blocked_runs": 0,
