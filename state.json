@@ -2680,6 +2680,13 @@
    "price": 5000,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE Intens Intens"
+  },
+  "3604899636": {
+   "first_seen": "2026-12-21T11:07:52+00:00",
+   "notified": false,
+   "price": 4500,
+   "reason": "kara liste: 'unfall'",
+   "title": "Suche Renault Zoe nach Unfall oder mit Defekt.!!!!"
   }
  },
  "blocked_runs": 0,
