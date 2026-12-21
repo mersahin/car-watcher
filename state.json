@@ -2701,8 +2701,29 @@
    "price": 5999,
    "reason": "",
    "title": "Renault ZOE Zoe Zen"
+  },
+  "3605039264": {
+   "first_seen": "2026-12-21T15:07:39+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "privat + 214 km (> 100 km)",
+   "title": "Renault ZOE Life ZOE (mit LeihBatterie) 22 kwh"
+  },
+  "3605075673": {
+   "first_seen": "2026-12-21T15:08:02+00:00",
+   "notified": false,
+   "price": 3490,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Mitsubishi i-MiEV Elektroauto - neues Modell - defekt"
+  },
+  "3605107263": {
+   "first_seen": "2026-12-21T15:07:57+00:00",
+   "notified": false,
+   "price": 3400,
+   "reason": "privat + 167 km (> 100 km)",
+   "title": "Mitsubishi I-MiEV, wie c-Zero, iOn, Drilling"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
