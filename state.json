@@ -2722,6 +2722,13 @@
    "price": 3400,
    "reason": "privat + 167 km (> 100 km)",
    "title": "Mitsubishi I-MiEV, wie c-Zero, iOn, Drilling"
+  },
+  "3605135774": {
+   "first_seen": "2026-12-21T16:08:07+00:00",
+   "notified": false,
+   "price": 5900,
+   "reason": "kara liste: 'unfall'",
+   "title": "10"
   }
  },
  "blocked_runs": 0,
