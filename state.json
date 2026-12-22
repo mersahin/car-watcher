@@ -2757,6 +2757,13 @@
    "price": 4440,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE Zoe Life - TEXT LESEN ! ! ! !"
+  },
+  "3605887626": {
+   "first_seen": "2026-12-22T17:06:57+00:00",
+   "notified": false,
+   "price": 5800,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault Zoe 41kWh PDC, Kamera, Sitzheizung, Keyless, AT Motor"
   }
  },
  "blocked_runs": 0,
