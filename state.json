@@ -2750,6 +2750,13 @@
    "price": 4900,
    "reason": "",
    "title": "Renault Zoe"
+  },
+  "3605760525": {
+   "first_seen": "2026-12-22T14:08:26+00:00",
+   "notified": false,
+   "price": 4440,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Zoe Life - TEXT LESEN ! ! ! !"
   }
  },
  "blocked_runs": 0,
