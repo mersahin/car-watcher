@@ -2743,6 +2743,13 @@
    "price": 5799,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe R135 1.Hand 8xfach bereift Export/Bastler"
+  },
+  "3605612221": {
+   "first_seen": "2026-12-22T11:07:18+00:00",
+   "notified": true,
+   "price": 4900,
+   "reason": "",
+   "title": "Renault Zoe"
   }
  },
  "blocked_runs": 0,
