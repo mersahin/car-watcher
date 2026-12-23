@@ -2778,6 +2778,13 @@
    "price": 3750,
    "reason": "kara liste: 'beschädigt'",
    "title": "Citroen Elektro C Zero"
+  },
+  "3606381587": {
+   "first_seen": "2026-12-23T13:08:08+00:00",
+   "notified": false,
+   "price": 5900,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE R110 Experience NAVI R-KAM  KLIMA"
   }
  },
  "blocked_runs": 0,
