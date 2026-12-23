@@ -2771,6 +2771,13 @@
    "price": 5650,
    "reason": "privat + 259 km (> 100 km)",
    "title": "Renault ZOE TÜV Neu Eigentumsbatterie"
+  },
+  "3606298842": {
+   "first_seen": "2026-12-23T12:11:08+00:00",
+   "notified": false,
+   "price": 3750,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Citroen Elektro C Zero"
   }
  },
  "blocked_runs": 0,
