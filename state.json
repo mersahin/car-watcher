@@ -2799,6 +2799,20 @@
    "price": 2900,
    "reason": "privat + 424 km (> 100 km)",
    "title": "TOP Zweitwagen TÜV mängelfr Garagenwagen supergünstig Steckdose"
+  },
+  "3606951153": {
+   "first_seen": "2026-12-24T16:08:29+00:00",
+   "notified": false,
+   "price": 5800,
+   "reason": "privat + 330 km (> 100 km)",
+   "title": "Renault Zoe 22kWh • TÜV"
+  },
+  "3606953091": {
+   "first_seen": "2026-12-24T16:08:23+00:00",
+   "notified": false,
+   "price": 5800,
+   "reason": "privat + 325 km (> 100 km)",
+   "title": "Renault ZOE Zen Zen"
   }
  },
  "blocked_runs": 0,
