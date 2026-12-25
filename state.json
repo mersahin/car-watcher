@@ -2820,6 +2820,13 @@
    "price": 6490,
    "reason": "privat + 289 km (> 100 km)",
    "title": "Renault ZOE Q210 Intens | Kaufbatterie"
+  },
+  "3607365335": {
+   "first_seen": "2026-12-25T16:08:03+00:00",
+   "notified": false,
+   "price": 4300,
+   "reason": "kiralık batarya: 'leasing-batterie'",
+   "title": "Nissan Leaf Acenta Elektro"
   }
  },
  "blocked_runs": 0,
