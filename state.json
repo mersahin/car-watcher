@@ -2827,6 +2827,13 @@
    "price": 4300,
    "reason": "kiralık batarya: 'leasing-batterie'",
    "title": "Nissan Leaf Acenta Elektro"
+  },
+  "3608003845": {
+   "first_seen": "2026-12-26T16:07:41+00:00",
+   "notified": false,
+   "price": 6250,
+   "reason": "privat + 335 km (> 100 km)",
+   "title": "Renault ZOE"
   }
  },
  "blocked_runs": 0,
