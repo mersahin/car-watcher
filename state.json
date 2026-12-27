@@ -2834,6 +2834,13 @@
    "price": 6250,
    "reason": "privat + 335 km (> 100 km)",
    "title": "Renault ZOE"
+  },
+  "3608379854": {
+   "first_seen": "2026-12-27T10:07:14+00:00",
+   "notified": false,
+   "price": 4500,
+   "reason": "privat + 104 km (> 100 km)",
+   "title": "Peugeot ION"
   }
  },
  "blocked_runs": 0,
