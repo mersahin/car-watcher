@@ -2855,6 +2855,13 @@
    "price": 4900,
    "reason": "kara liste: 'unfall'",
    "title": "Renault Zoe Experience  R135/50 kWh / 1. Hand /TÜV 11/27"
+  },
+  "3609792342": {
+   "first_seen": "2026-12-28T17:07:03+00:00",
+   "notified": false,
+   "price": 6999,
+   "reason": "kara liste: 'unfall'",
+   "title": "Renault ZOE Life R90 Life"
   }
  },
  "blocked_runs": 0,
