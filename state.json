@@ -2862,6 +2862,13 @@
    "price": 6999,
    "reason": "kara liste: 'unfall'",
    "title": "Renault ZOE Life R90 Life"
+  },
+  "3609897651": {
+   "first_seen": "2026-12-28T19:06:41+00:00",
+   "notified": false,
+   "price": 6990,
+   "reason": "kiralık batarya: 'mietbatterie'",
+   "title": "Renault ZOE Life R90 Life"
   }
  },
  "blocked_runs": 0,
