@@ -2869,6 +2869,13 @@
    "price": 6990,
    "reason": "kiralık batarya: 'mietbatterie'",
    "title": "Renault ZOE Life R90 Life"
+  },
+  "3610185929": {
+   "first_seen": "2026-12-29T09:08:54+00:00",
+   "notified": false,
+   "price": 4800,
+   "reason": "privat + 337 km (> 100 km)",
+   "title": "Renault Zoe mit Batterie ( keine Mietbatterie )Auto"
   }
  },
  "blocked_runs": 0,
