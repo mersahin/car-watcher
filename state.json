@@ -2883,6 +2883,13 @@
    "price": 4900,
    "reason": "",
    "title": "Renault ZOE Life Life"
+  },
+  "3610402129": {
+   "first_seen": "2026-12-29T12:11:06+00:00",
+   "notified": false,
+   "price": 2800,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault ZOE Intens"
   }
  },
  "blocked_runs": 0,
