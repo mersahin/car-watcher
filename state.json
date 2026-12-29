@@ -2890,6 +2890,13 @@
    "price": 2800,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault ZOE Intens"
+  },
+  "3610797762": {
+   "first_seen": "2026-12-29T18:09:04+00:00",
+   "notified": false,
+   "price": 1490,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Nissan leaf"
   }
  },
  "blocked_runs": 0,
