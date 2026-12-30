@@ -2904,6 +2904,20 @@
    "price": 6000,
    "reason": "kara liste: 'beschädigt'",
    "title": "Nissan Leaf 30 kwh"
+  },
+  "3611236665": {
+   "first_seen": "2026-12-30T12:10:55+00:00",
+   "notified": false,
+   "price": 5500,
+   "reason": "privat + 336 km (> 100 km)",
+   "title": "Renault ZOE Intens mit Batterie Intens"
+  },
+  "3611284915": {
+   "first_seen": "2026-12-30T12:10:49+00:00",
+   "notified": false,
+   "price": 5500,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "Renault Zoe Wechselrichter defekt"
   }
  },
  "blocked_runs": 0,
