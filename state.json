@@ -2925,8 +2925,15 @@
    "price": 6900,
    "reason": "privat + 350 km (> 100 km)",
    "title": "Renault ZOE Intens Intens"
+  },
+  "3611722544": {
+   "first_seen": "2026-12-30T21:07:19+00:00",
+   "notified": false,
+   "price": 6500,
+   "reason": "privat + 325 km (> 100 km)",
+   "title": "Renault Zoe 61.000km Eigenbatterie 22kwh"
   }
  },
- "blocked_runs": 1,
+ "blocked_runs": 0,
  "empty_runs": 0
 }
