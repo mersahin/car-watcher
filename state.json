@@ -2918,6 +2918,13 @@
    "price": 5500,
    "reason": "kara liste: 'beschädigt'",
    "title": "Renault Zoe Wechselrichter defekt"
+  },
+  "3611654919": {
+   "first_seen": "2026-12-30T18:09:06+00:00",
+   "notified": false,
+   "price": 6900,
+   "reason": "privat + 350 km (> 100 km)",
+   "title": "Renault ZOE Intens Intens"
   }
  },
  "blocked_runs": 0,
