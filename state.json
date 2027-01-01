@@ -2946,6 +2946,20 @@
    "price": 3990,
    "reason": "",
    "title": "Renault Zoe Zen – 22 kWh Batterie Eigentum"
+  },
+  "3612743161": {
+   "first_seen": "2027-01-01T15:07:28+00:00",
+   "notified": false,
+   "price": 2500,
+   "reason": "kara liste: 'beschädigt'",
+   "title": "5"
+  },
+  "3612748755": {
+   "first_seen": "2027-01-01T15:07:17+00:00",
+   "notified": false,
+   "price": 3000,
+   "reason": "privat + 180 km (> 100 km)",
+   "title": "Nissan  2012"
   }
  },
  "blocked_runs": 0,
