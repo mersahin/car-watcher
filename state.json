@@ -2939,6 +2939,13 @@
    "price": 4350,
    "reason": "",
    "title": "Renault ZOE"
+  },
+  "3612455833": {
+   "first_seen": "2027-01-01T10:07:45+00:00",
+   "notified": true,
+   "price": 3990,
+   "reason": "",
+   "title": "Renault Zoe Zen – 22 kWh Batterie Eigentum"
   }
  },
  "blocked_runs": 0,
